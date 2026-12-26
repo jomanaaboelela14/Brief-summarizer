@@ -1,3 +1,4 @@
+const path = require("path");
 require("dotenv").config();
 
 const express = require("express");
@@ -8,8 +9,7 @@ const port = 3000;
 app.use(express.json({ limit: "1mb" }));
 
 // Serve the frontend files
-app.use(express.static(__dirname));
-
+app.use(express.static(path.join(__dirname, "public")));
 // Handle summarization requests
 app.post("/api/summarize", async (req, res) => {
     const { text, length, style } = req.body;
@@ -19,8 +19,6 @@ app.post("/api/summarize", async (req, res) => {
     }
 
     const apiKey = process.env.GROQ_API_KEY;
-    console.log("API key loaded:", !!apiKey);
-    console.log("API key length:", apiKey ? apiKey.length : 0);
     if (!apiKey) {
         return res.status(500).json({ error: "Server is missing GROQ_API_KEY." });
     }
