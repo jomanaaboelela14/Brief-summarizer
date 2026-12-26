@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css"/>
+    <link rel="stylesheet" href="CSS/style.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/18690602 (1).png">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/18690/18690602.png">
+</head>
+<body>
+
+<!-- Start Loader -->
+ <!-- From Uiverse.io by Ashon-G --> 
+    <div class="loader-container d-none" id="loader">
+        <div class="macbook">
+            <div class="macbook__topBord">
+            <div class="macbook__display">
+                <div class="macbook__load"></div>
+            </div>
+            </div>
+            <div class="macbook__underBord">
+            <div class="macbook__keybord">
+                <div class="keybord">
+                <div class="keybord__touchbar"></div>
+                <ul class="keybord__keyBox">
+                    <li class="keybord__key key--01"></li>
+                    <li class="keybord__key key--02"></li>
+                    <li class="keybord__key key--03"></li>
+                    <li class="keybord__key key--04"></li>
+                    <li class="keybord__key key--05"></li>
+                    <li class="keybord__key key--06"></li>
+                    <li class="keybord__key key--07"></li>
+                    <li class="keybord__key key--08"></li>
+                    <li class="keybord__key key--09"></li>
+                    <li class="keybord__key key--10"></li>
+                    <li class="keybord__key key--11"></li>
+                    <li class="keybord__key key--12"></li>
+                    <li class="keybord__key key--13"></li>
+                </ul>
+                <ul class="keybord__keyBox--under">
+                    <li class="keybord__key key--14"></li>
+                    <li class="keybord__key key--15"></li>
+                    <li class="keybord__key key--16"></li>
+                    <li class="keybord__key key--17"></li>
+                    <li class="keybord__key key--18"></li>
+                    <li class="keybord__key key--19"></li>
+                    <li class="keybord__key key--20"></li>
+                    <li class="keybord__key key--21"></li>
+                    <li class="keybord__key key--22"></li>
+                    <li class="keybord__key key--23"></li>
+                    <li class="keybord__key key--24"></li>
+                </ul>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+<!-- End Loader -->
+
+
+<!-- Start NavBar Section -->
+    <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
+        <div class="container navbar-container shadow-sm rounded-pill px-4 py-2">
+
+            <a class="nav-link fs-4xl text-white" href="#brief">
+                <i class="fas fa-file-alt me-1"></i> Brief
+            </a>
+
+            <div class="navbar-nav ms-auto flex-row flex-wrap justify-content-center align-items-center gap-2 gap-lg-5">
+                <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                <a class="nav-link" href="#features">Features</a>
+                <a class="nav-link" href="#how-it-works">How it works</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#summarize">Try summarizer</a>
+                <a class="nav-link" href="#auth" id="loginLink">Log In</a>
+                <a class="btn btn-primary rounded-pill px-4" href="#auth" id="signupLink">Sign Up</a>
+            </div>
+
+        </div>
+    </nav>
+
+<!-- End NavBar Section -->
+
+
+
+<!-- Start Home Section -->
+    <header id="home" class="home-hero min-vh-100 d-flex justify-content-center align-items-center">
+        
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <span class="badge rounded-pill px-3 py-2 mb-4 fs-2xl">
+                        Text Summarization
+                    </span>
+                    <h1 class="fw-bold fs-5xl">
+                        Too long? <span>Summarize it</span>
+                    </h1>
+                    <p class="typing fw-semibold fs-3xl mx-auto mx-lg-0">
+                        Turn lengthy documents into simpler summaries.
+                    </p>
+                    <a href="#summarize" class="btn btn-primary btn-lg rounded-pill px-4">
+                        Try Brief for free
+                        <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                    <a href="#how-it-works" class="btn btn-outline-light btn-lg rounded-pill px-4 ms-2">
+                        How it works
+                    </a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="d-flex flex-column align-items-center gap-3">
+                        <div class="home-card rounded-4 p-4 w-75 text-white"
+                            style="background-color: #241827;">
+                            <i class="fas fa-file-alt fs-2 mb-3 home-icon"></i>
+                            <h5 class="fw-bold text-white">Your Text</h5>
+                            <p class="mb-0 card-description">
+                                Long documents, paragraphs, and articles
+                            </p>
+                        </div>
+                        <i class="fa-solid fa-angles-down"></i>
+                        <div class="home-card rounded-4 p-4 w-75 text-white"
+                            style="background-color: #241827;">
+                            <i class="fas fa-list-check fs-2 mb-3 home-icon"></i>
+                            <h5 class="fw-bold text-white">Your Summary</h5>
+                            <p class="mb-0 card-description">
+                                The main ideas, simplified and ready
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+<!-- End Home Section -->
+
+
+<!-- Start Feautures Section -->
+    <section id="features" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill px-3 py-2 mb-3 fs-2xl">What We Offer?</span>
+                <h2 class="fw-bold fs-1">More understanding, less reading</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="fg-emphasis-warning shadow rounded-4 p-4 h-100 feature-card">
+                        <i class="fas fa-file-upload text-primary fs-2 mb-4"></i>
+                        <h5 class="fw-bold">Easy Upload</h5>
+                        <p class="text-secondary mb-0">
+                            Paste your text or upload a file
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="fg-emphasis-info shadow rounded-4 p-4 h-100 feature-card">
+                        <i class="fas fa-sliders-h text-success fs-2 mb-4"></i>
+                        <h5 class="fw-bold">Your preferences</h5>
+                        <p class="text-secondary mb-0">
+                            Choose your preferred summary length.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="fg-emphasis-primary shadow rounded-4 p-4 h-100 feature-card">
+                        <i class="fas fa-copy text-info fs-2 mb-4"></i>
+                        <h5 class="fw-bold">Ready to use</h5>
+                        <p class="text-secondary mb-0">
+                            Copy or download your summary whenever you need it.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+<!-- End Features Section -->
+
+<!-- Start How It Works Section -->
+    <section id="how-it-works" class="py-6">
+        <div class="container py-6">
+
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill px-3 py-3 mb-3 fs-2xl">How It Works</span>
+                <h2 class="fw-bold py-3">Your summary in three simple steps</h2>
+                <p class="text-secondary">Save time and get straight to the important information.</p>
+            </div>
+
+            <div class="row g-5 align-items-center justify-content-center">
+
+                <div class="col-lg-5 text-center">
+                    <img src="images/From Document to Summary.png"
+                        alt="How the summarizer works"
+                        class="img-fluid rounded-4">
+                </div>
+
+                <div class="col-lg-5 d-flex flex-column align-items-center">
+
+                <div class="d-flex gap-3 mb-4 w-75">
+                    <div class="badge rounded-circle p-3 step-number">1</div>
+                    <div>
+                        <h5 class="fw-bold">Add Your Text</h5>
+                        <p class="text-secondary mb-0">
+                            Paste your text or upload a document to get started.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-3 mb-4 w-75">
+                    <div class="badge rounded-circle p-3 step-number">2</div>
+                    <div>
+                        <h5 class="fw-bold">Customize Your Summary</h5>
+                        <p class="text-secondary mb-0">
+                            Choose your preferred summary length and format.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-3 mb-4 w-75">
+                    <div class="badge rounded-circle p-3 step-number">3</div>
+                    <div>
+                        <h5 class="fw-bold">Get Your Summary</h5>
+                        <p class="text-secondary mb-0">
+                            Let summarizer extract the key information and generate your summary.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-2">
+                    <a href="#summarize" class="btn btn-primary btn-lg rounded-pill px-5">
+                        Try Summarizer Now
+                    </a>
+                </div>
+
+            </div>
+
+            </div>
+        </div>
+    </section>
+<!-- End How It Works Section -->
+
+<!-- Start Who Is It For Section -->
+    <section id="who-is-it-for" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill px-3 py-2 mb-3 fs-2xl">Made For Everyone</span>
+            </div>
+
+            <div class="who-cards">
+                <div>
+                    <div class="card h-100 shadow-sm border-2 rounded-9">
+                        <img src="images/pngtree-highschool-student-friends-learning-together-cartoon-free-download-png-image_13745603.png" class="card-img-top rounded-top-4 border" alt="">
+                        <div class="card-body p-4">
+                            <h4 class="card-title">Students</h4>
+                            <p class="card-text text-secondary">
+                                Summarize lecture notes, articles, and research papers to study more efficiently.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card h-100 shadow-sm border-2 rounded-9">
+                        <img src="images/man-suit-holding-newspaper-microphone_864013-3975.avif" class="card-img-top rounded-top-4 border" alt="">
+                        <div class="card-body p-4">
+                            <h4 class="card-title">Journalists</h4>
+                            <p class="card-text text-secondary">
+                                Quickly extract key information from reports, articles, and lengthy sources.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card h-100 shadow-sm border-2 rounded-9">
+                        <img src="images/istockphoto-1530007460-612x612.png" class="card-img-top rounded-top-4 border" alt="">
+                        <div class="card-body p-4">
+                            <h4 class="card-title">Researchers and professionals</h4>
+                            <p class="card-text text-secondary">
+                                Save time reviewing research papers, reports, and professional documents.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card h-100 shadow-sm border-2 rounded-9">
+                        <img src="images/istockphoto-951047572-612x612.png" class="card-img-top rounded-top-4 border" alt="">
+                        <div class="card-body p-4">
+                            <h4 class="card-title">Teachers</h4>
+                            <p class="card-text text-secondary">
+                                Simplify educational materials and prepare clear, concise learning resources.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="card h-100 shadow-sm border-2 rounded-9">
+                        <img src="images/delightful-cartoon-writer-character-illustration-perfect-literary-educational-designs-kids-books-writing-resources-401785674.png" class="card-img-top rounded-top-4 border" alt="">
+                        <div class="card-body p-4">
+                            <h4 class="card-title">Writers</h4>
+                            <p class="card-text text-secondary">
+                                Gather key ideas from references and organize information for your next project.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            
+                <div>
+                    <div class="card h-100 shadow-sm border-2 rounded-9">
+                        <img src="images/images.png" class="card-img-top rounded-top-4 border" alt="">
+                        <div class="card-body p-4">
+                            <h4 class="card-title">Everyday Readers</h4>
+                            <p class="card-text text-secondary">
+                                 Get the main points from online articles, blogs, and lengthy web pages.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- End Who Is It For Section -->
+
+<!-- Start Summarizer Section-->
+    <section id="summarize" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill px-3 py-2 mb-3 fs-2xl">Your Workspace</span>
+                <h2 class="fw-bold">Summarizer</h2>
+                <p class="text-secondary mb-0">
+                    Paste your text or upload a file to get your summary.
+                </p>
+            </div>
+            <div class="row g-4 align-items-stretch">
+                <div class="lg:col-7">
+                    <div class="card border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4 p-lg-5">
+
+                            <div class="d-flex align-items-center justify-content-between mb-4">
+                                <h4 class="fw-bold mb-0">Your Text</h4>
+                                <i class="fas fa-file-alt text-primary fs-4"></i>
+                            </div>
+                            <div class="mb-4">
+                                <label for="textInput" class="form-label fw-semibold">
+                                    Enter your text
+                                </label>
+                                <textarea class="form-control" id="textInput"
+                                    rows="7"
+                                    placeholder="Paste your text here..."></textarea>
+
+                                <div id="textError" class="alert alert-danger fs-5 mt-2 d-none">
+                                    Please enter some text.
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="fileInput" class="form-label fw-semibold">
+                                    Or upload a document
+                                </label>
+                                <input class="form-control" type="file" id="fileInput"
+                                    accept=".txt,.pdf,.docx">
+                                <div class="form-text">
+                                    Supported formats: TXT, PDF and DOCX.
+                                </div>
+                            </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="summaryLength" class="form-label fw-semibold">
+                                    Summary Length
+                                </label>
+
+                                <select class="form-select" id="summaryLength">
+                                    <option value="short">Short</option>
+                                    <option value="medium" selected>Medium</option>
+                                    <option value="long">Long</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="summaryStyle" class="form-label fw-semibold">
+                                    Summary Format
+                                </label>
+
+                                <select class="form-select" id="summaryStyle">
+                                    <option value="paragraph" selected>Paragraph</option>
+                                    <option value="bullet-points">Bullet Points</option>
+                                    <option value="key-takeaways">Key Takeaways</option>
+                                </select>
+                            </div>
+
+                        </div>
+                        <div class="text-center mt-4">
+                            <button id="generate-btn" class="btn btn-primary rounded-pill">
+                                <i class="fas fa-wand-magic-sparkles magic-icon"></i>
+                                Generate Summary
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+                </div>
+                
+                <div class="lg:col-5">
+                    <div class="card border-0 shadow-sm rounded-4 h-100">
+                        <div class="card-body p-4 p-lg-5 d-flex flex-column">
+
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h4 class="fw-bold mb-0">Your Summary</h4>
+                                <i class="fas fa-sparkles text-primary fs-4"></i>
+                            </div>
+
+                            <div id="successMessage" class="success-message d-none">
+                                <i class="fas fa-check-circle"></i>
+                                Summary generated successfully!
+                            </div>
+
+                            <div class="summary-container mt-4">
+                                <div id="summary-result" class="summary-output bg-light rounded-4 p-4"
+                                    role="status" aria-live="polite">
+                                    <p class="text-secondary text-center mb-0">
+                                        Your summary will appear here.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                </div>
+
+            </div>
+        </div>
+           
+    </section>
+<!-- End Summarizer Section -->
+
+
+<!-- Start FAQ Section -->
+    <section id="faq" class="py-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-12 lg:col-4">
+                    <h2 class="faqTitle fs-3xl fw-normal lh-sm mb-3">Frequently Asked <strong class="d-block fw-bold">Questions</strong></h2>
+                    <p class="faqDescription lh-lg">
+                        Here are some common questions about our summarizer tool. If you have any other questions, feel free to reach out to our support team.
+                    </p>
+                </div>
+
+                <div class="col-12 lg:col-8">
+
+                    <div class="accordion" id="faqAccordion">
+
+                        <details class="accordion-item border-0 rounded-0 shadow-sm mb-4 bg-white" open>
+                            <summary class="accordion-header d-flex align-items-center justify-content-between gap-3 p-4 fw-semibold fs-lg">
+                                <span>
+                                    <span class="faqNumber me-2">1.</span>
+                                    What is Brief?
+                                </span>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </summary>
+
+                            <div class="accordion-body text-secondary lh-lg">
+                                Brief is an AI-powered tool that turns lengthy text into clear and concise summaries.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item border-0 rounded-0 shadow-sm mb-4 bg-white" name="faqGroup">
+                            <summary class="accordion-header d-flex align-items-center justify-content-between gap-3 p-4 fw-semibold fs-lg">
+                                <span>
+                                    <span class="faqNumber me-2">2.</span>
+                                    How can I summarize my text?
+                                </span>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </summary>
+
+                            <div class="accordion-body text-secondary lh-lg">
+                                To summarize your text, simply paste it into the text area and click the "Summarize" button. Our summarizer will generate a concise summary for you.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item border-0 rounded-0 shadow-sm mb-4 bg-white" name="faqGroup">
+                            <summary class="accordion-header d-flex align-items-center justify-content-between gap-3 p-4 fw-semibold fs-lg">
+                                <span>
+                                    <span class="faqNumber me-2">3.</span>
+                                    Can I choose the summary length?
+                                </span>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </summary>
+
+                            <div class="accordion-body text-secondary lh-lg">
+                                Yes, you can choose the length of the summary. Our tool allows you to select from short, medium, or long summaries based on your preference.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item border-0 rounded-0 shadow-sm mb-4 bg-white" name="faqGroup">
+                            <summary class="accordion-header d-flex align-items-center justify-content-between gap-3 p-4 fw-semibold fs-lg">
+                                <span>
+                                    <span class="faqNumber me-2">4.</span>
+                                    What summary formats are available?
+                                </span>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </summary>
+                            </summary>
+
+                            <div class="accordion-body text-secondary">
+                                You can generate your summary as a paragraph, bullet points, or key takeaways.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item border-0 rounded-0 shadow-sm mb-4 bg-white" name="faqGroup">
+                            <summary class="accordion-header d-flex align-items-center justify-content-between gap-3 p-4 fw-semibold fs-lg">
+                                <span>
+                                    <span class="faqNumber me-2">5.</span>
+                                    Which file formats are supported?
+                                </span>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </summary>
+
+                            <div class="accordion-body text-secondary lh-lg">
+                                Our summarizer supports text files (.txt), PDF documents (.pdf), and Word documents (.docx). You can upload any of these formats to generate a summary.
+                            </div>
+                        </details>
+
+                        <details class="accordion-item border-0 rounded-0 shadow-sm mb-4 bg-white" name="faqGroup">
+                            <summary class="accordion-header d-flex align-items-center justify-content-between gap-3 p-4 fw-semibold fs-lg">
+                                <span>
+                                    <span class="faqNumber me-2">6.</span>
+                                    Who can use Brief?
+                                </span>
+                                <i class="fas fa-chevron-down accordion-icon"></i>
+                            </summary>
+
+                            <div class="accordion-body text-secondary lh-lg">
+                                Our summarizer is available to anyone who needs to quickly understand the main points of a document. Whether you're a student, professional, or researcher, you can use our tool to save time and improve your productivity.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- End FAQ Section -->
+
+
+<!-- Start About Section -->
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="row text-center align-items-center justify-content-center g-5">
+                <div class="col-md-6">
+                    <span class="badge rounded-pill px-4 py-4 mb-3 fs-2xl">
+                        About Us
+                    </span>
+
+                    <h2 class="fw-bold display-5 mb-4">
+                        About Our <span>Summarizer</span>
+                    </h2>
+
+                    <p class="text-secondary fs-1xl mb-4 fw-bold">
+                        Our text summarizer is designed to help you quickly extract the most important information from any document. Whether you're a student reviewing notes or a professional processing reports, our tool saves you time and effort.
+                    </p>
+
+                    <div class="d-flex flex-wrap justify-content-center gap-4">
+                        <div class="about-feature">
+                            <i class="fas fa-bolt fs-4 mb-2"></i>
+                            <h6 class="fw-bold">Save Time</h6>
+                        </div>
+
+                        <div class="about-feature">
+                            <i class="fas fa-bullseye fs-4 mb-2"></i>
+                            <h6 class="fw-bold">Get Key Points</h6>
+                        </div>
+
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle fs-4 mb-2"></i>
+                            <h6 class="fw-bold">Work Smarter</h6>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 text-center">
+                    <img src="images/4dc15313-7377-4db2-a60a-ce01ac8422fe_removalai_preview.png"
+                        alt="A document transformed into a concise summary"
+                        class="img rounded-5 about-image">
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- End About Section -->
+
+<!-- Start Log in Section -->
+<section id="auth" class="py-5">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-7 col-lg-5">
+                <div class="card shadow border-0 rounded-4">
+                    <div class="card-body p-4 p-md-5">
+                        <form id="signupForm" class="vstack gap-3" novalidate>
+                            <div class="text-center mb-3">
+                                <h2 class="fw-bold">Create an Account</h2>
+                                <p class="text-secondary">Join Brief and simplify your reading.</p>
+                            </div>
+                            <div>
+                                <label for="signupName" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="signupName"
+                                    placeholder="Enter your full name"
+                                    pattern="[A-Za-z ]+"
+                                    required>
+                                <div class="invalid-feedback">
+                                    Please enter your name using English letters only.
+                                </div>
+                                <div class="valid-feedback">Looks good!</div>
+                            </div>
+                            <div>
+                                <label for="signupEmail" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="signupEmail"
+                                    placeholder="example@email.com"
+                                    required>
+                                <div class="invalid-feedback">
+                                    Please enter a valid email address.
+                                </div>
+                                <div class="valid-feedback">Looks good!</div>
+                            </div>
+                            <div>
+                                <label for="signupPassword" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="signupPassword"
+                                    placeholder="Create a password"
+                                    required>
+                                <div class="invalid-feedback">
+                                    Please enter a password.
+                                </div>
+                            </div>
+                            <div>
+                                <label for="confirmPassword" class="form-label">Confirm Password</label>
+                                <input type="password" class="form-control" id="confirmPassword"
+                                    placeholder="Confirm your password"
+                                    required>
+                                <div class="invalid-feedback">
+                                    Passwords do not match.
+                                </div>
+                                <div class="valid-feedback">Passwords match!</div>
+                            </div>
+                            <div id="signupMessage" class="alert d-none" role="alert"></div>
+                            <button type="submit" class="btn btn-primary rounded-pill mt-2">
+                                Sign Up
+                            </button>
+                            <p class="text-center mb-0">
+                                Already have an account?
+                                <a href="#" id="showLogin">Log In</a>
+                            </p>
+                        </form>
+                        <form id="loginForm" class="vstack gap-3 d-none" novalidate>
+                            <div class="text-center mb-3">
+                                <h2 class="fw-bold">Welcome Back</h2>
+                                <p class="text-secondary">Log in to continue using Brief.</p>
+                            </div>
+                            <div>
+                                <label for="loginEmail" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="loginEmail"
+                                    placeholder="Enter your email"
+                                    required>
+                                <div class="invalid-feedback">
+                                    Please enter a valid email address.
+                                </div>
+                            </div>
+                            <div>
+                                <label for="loginPassword" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="loginPassword"
+                                    placeholder="Enter your password"
+                                    required>
+                                <div class="invalid-feedback">
+                                    Please enter your password.
+                                </div>
+                            </div>
+                            <div id="loginMessage" class="alert d-none"></div>
+                            <button type="submit" class="btn btn-primary rounded-pill mt-2">
+                                Log In
+                            </button>
+
+                            <p class="text-center mb-0">
+                                Don't have an account?
+                                <a href="#" id="showSignup">Sign Up</a>
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End Log in Section -->
+
+
+<!-- Start Footer Section -->
+
+    <footer class="text-white py-5" style="background-color: #241827;">
+        <div class="container">
+
+            <div class="row align-items-center gy-4">
+
+                <div class="col-md-6 text-center text-md-start">
+                    <h3 class="fw-bold mb-2 text-white">Text Summarization</h3>
+                    <p class="text-white-50 mb-0">
+                        Making information easier to understand, one summary at a time.
+                    </p>
+                </div>
+
+                <div class="col-md-6 text-center text-md-end text-white">
+                    <h6 class="fw-semibold mb-3 text-white">Follow Us</h6>
+
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" class="social-link" aria-label="Threads">
+                            <i class="fa-brands fa-threads"></i>
+                        </a>
+
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="social-link" aria-label="X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+                <p class="text-white-50 mb-0">
+                    &copy; 2026 Text Summarization. All rights reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+<!-- End Footer Section -->
+
+    <button id="scrollTopBtn" class="btn btn-warning rounded-circle d-none">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.13.0/mammoth.browser.min.js"></script>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+    
+</body>
+</html>
